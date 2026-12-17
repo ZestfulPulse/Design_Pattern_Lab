@@ -31,6 +31,20 @@ Availability does not mean usage. A showcase must list only the sources actually
 | shadcn/ui | Implementation primitives for compatible web stacks | Implementation library only, not a DPL design authority |
 | Anime.js | Motion implementation option for compatible web projects | Implementation library only, not a DPL design authority |
 
+## Design principle sets
+
+The [Design Principles Baseline](DESIGN_PRINCIPLES.md) names seven published principle sets. DPL lists the principle names and its own working summaries; it does not reproduce the authors' explanatory text.
+
+| Source | Set |
+|---|---|
+| Dieter Rams | Ten principles of good design |
+| Apple, WWDC26 session 250 "Principles of great design" | Eight design principles |
+| Jakob Nielsen, Nielsen Norman Group | Ten usability heuristics |
+| Don Norman, *The Design of Everyday Things* | Six design principles (the commonly taught list) |
+| Gestalt psychology (Wertheimer, Koffka, Köhler and later work) | Laws of perceptual grouping |
+| Jon Yablonski, *Laws of UX* (lawsofux.com) | Ten laws from the book; other entries by name |
+| Ben Shneiderman, *Designing the User Interface* | Eight golden rules |
+
 ## Internal verification proposal provenance
 
 The structured evidence/verdict work was informed by a **user-supplied DPL design proposal and reference prototype (2026-10-06)**. DPL adopted the evidence-contract, philosophy-check, run-ledger, assumption-register, and verdict-gate ideas selectively rather than treating the proposal as a new user-facing skill.

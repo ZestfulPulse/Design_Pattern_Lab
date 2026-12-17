@@ -446,6 +446,8 @@ Design_Pattern_Lab/
       │  ├─ PATTERN_SELECTOR.md
       │  ├─ NATIVE_SWIFTUI_PATTERNS.md
       │  ├─ MENGTO_WEB_PATTERNS.md
+   │  ├─ DESIGN_PRINCIPLES.md
+      │  ├─ DESIGN_PRINCIPLES.md
       │  └─ CORE_CAPABILITIES.md
       ├─ schemas/
       └─ templates/
