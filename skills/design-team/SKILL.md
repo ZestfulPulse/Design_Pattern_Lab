@@ -24,6 +24,8 @@ Use this authority order:
 
 A product-specific source of truth always outranks generic guidance from a design library, style catalog, or reference repository.
 
+Level 6 has a standing baseline: the seven principle sets in [Design Principles Baseline](references/DESIGN_PRINCIPLES.md) (Rams, Apple, Nielsen, Norman, Gestalt, Laws of UX, Shneiderman). Apply it on every design pass without being asked. It never outranks levels 1–5.
+
 The active Codex session may run on Windows, on a Mac mini reached through SSH, or in another supported environment. Design Team must work in whichever environment currently owns the product repository and Codex session. Do not assume Windows-only or macOS-only execution.
 
 Signing-specific work remains a macOS responsibility. Supabase, Cloudflare, backend, deployment, security, routes, package dependencies, and data contracts are outside a design request unless the user includes them.
@@ -204,6 +206,8 @@ Check:
 - data visualization quality when relevant;
 - whether any proposed element invents unsupported metrics, content, claims, or capabilities.
 
+Walk the eight review questions of the [Design Principles Baseline](references/DESIGN_PRINCIPLES.md) over the changed surface, scaled to the change tier. Cite principle IDs for each violation; do not list principles that passed.
+
 Choose the few changes with the highest user impact.
 
 ### 4. Explore when the change tier warrants it
@@ -253,6 +257,8 @@ Before editing, form one concise direction covering:
 - interaction/motion;
 - what must remain unchanged.
 
+For major or brand-defining work, check the direction against the Rams (R) and Apple (A) sets in the baseline and note any conflict with product philosophy in one line.
+
 Offer alternatives only when materially different product directions remain unresolved.
 
 ### 7. Implement
@@ -275,6 +281,8 @@ For web, inspect at least one wide and one narrow viewport when possible.
 For native/mobile, inspect available simulator/device screenshots or rendered output.
 For interaction work, verify focus, tap/drag targets, loading/empty/error states, and motion behavior relevant to the changed area.
 
+Re-walk the baseline review questions against the rendered result. A baseline violation that blocks the primary task is a `FAIL` reason; other violations are warnings. A principle finding without rendered evidence is a hypothesis, not a finding.
+
 Never state visual QA passed without rendered evidence. Build success is not visual QA. Use PASS / PASS_WITH_WARNING / FAIL when a design verification result is useful, and state unverified areas explicitly.
 
 `NOT_VERIFIED` is reserved for visual work that lacks rendered evidence sufficient to judge the result. Tool absence alone does not force `NOT_VERIFIED`: real simulator/device/browser captures inspected by Design Team remain valid rendered evidence.
@@ -296,6 +304,7 @@ Report concisely:
 - what changed;
 - why it fits the product;
 - specialist engines actually used;
+- baseline principle violations found and fixed, by principle ID, and any left open;
 - exact files changed;
 - checks and viewport/device sizes actually inspected;
 - computed verdict when the structured gate was used;
